@@ -1,6 +1,8 @@
-# YouTube and Instagram experts
+# Studio platform and source experts
 
 The project-scoped Codex roles are [`youtube_expert`](../.codex/agents/youtube-expert.toml) and [`instagram_expert`](../.codex/agents/instagram-expert.toml). Ask for them by name, in parallel, when briefing a batch or reading back its results. Give both the same scene and intended audiences. Give the decision owner their two separate opinions before the edit. The [production plan](production-workflow-plan.md) governs independent review and publishing. [Codex custom agents](https://learn.chatgpt.com/docs/agent-configuration/subagents#custom-agents)
+
+Ask [`twitch_expert`](../.codex/agents/twitch-expert.toml) in parallel to match concurrent-stream chat surges to replay frames and check the exact creator-enabled export scope. Send gameplay with a standalone visual payoff to the platform experts for packaging. Log the source range, portrait rendition, and observed destination controls in the same round.
 
 ## Research checked November 19, 2026
 
